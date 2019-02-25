@@ -18,7 +18,7 @@ To try this teleportation use :
 To enable this feature open the **_settings.yml_** and change in the **_"waiting-room"_** section
 > enable: true
 
-You can allow player to move in the waiting-room, again in the **_"waiting-room"_** section:
+You can allow players to move in the waiting-room, again in the **_"waiting-room"_** section:
 > player-moves: true
 
 ***
