@@ -21,4 +21,22 @@ To enable bar messages for the countdown, open the **_settings.yml_** file and i
 To enable titles messages for the countdown, open the **_settings.yml_** file and in the section **_"messages-settings"_** set : 
 > titles-messages: true
 
-## After message
+## Configure After message
+
+To enable after message set open the **_settings.yml_** file, in the section **_"messages-settings"_** and in **_"after-message"_** set :
+> enable: true
+
+### Chat message
+To enable after message in chat message, open the **_settings.yml_** file, in the section **_"messages-settings"_**, then **_"after-message"_**, and finally **_"chat-message"_** set : 
+> enable: true
+
+### Bar message
+To enable after message in bar message, open the **_settings.yml_** file, in the section **_"messages-settings"_**, then **_"after-message"_** set : 
+> bar-message: true
+
+### Title message
+To enable after message in title message, open the **_settings.yml_** file, in the section **_"messages-settings"_**, then **_"after-message"_** set : 
+> title-message: true
+***
+Back in your server and reload the plugin with : 
+> /wbr reload
