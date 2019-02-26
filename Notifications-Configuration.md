@@ -30,6 +30,9 @@ To enable after message set open the **_settings.yml_** file, in the section **_
 To enable after message in chat message, open the **_settings.yml_** file, in the section **_"messages-settings"_**, then **_"after-message"_**, and finally **_"chat-message"_** set : 
 > enable: true
 
+If you want space between messages (like backspace) in the same section set : 
+> space: true
+
 ### Bar message
 To enable after message in bar message, open the **_settings.yml_** file, in the section **_"messages-settings"_**, then **_"after-message"_** set : 
 > bar-message: true
@@ -38,5 +41,5 @@ To enable after message in bar message, open the **_settings.yml_** file, in the
 To enable after message in title message, open the **_settings.yml_** file, in the section **_"messages-settings"_**, then **_"after-message"_** set : 
 > title-message: true
 ***
-Back in your server and reload the plugin with : 
+On your server, reload the plugin with : 
 > /wbr reload
