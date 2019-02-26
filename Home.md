@@ -2,7 +2,7 @@
 
 WaitBeforeRespawn is a spigot plugin who add countdown before players respawn. They can't move until the countdown over.
 
-**I'm not english, please if you see errors please open a ticket issue !**
+**I'm not english, please if you see errors please open a ticket [issue](https://github.com/Plixe/WaitBeforeRespawn/issues) !**
 
 ## Wiki's page list:
 * [Commands And Permissions](https://github.com/Plixe/WaitBeforeRespawn/wiki/Commands-And-Permissions)
