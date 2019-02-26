@@ -2,7 +2,7 @@
 
 When player is in waiting time, a countdown appear. There are two message, first the coutdown and then a after message at the end of the countdown.
 
-All message are configurable in the **_messages.yml_** file.
+All messages are configurable in the **_messages.yml_** file.
 
 ## Configure the countdown message
 
