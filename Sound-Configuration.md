@@ -11,3 +11,10 @@ Minecraft's sounds name change between versions, and that create errors. Be care
 * 1.11 sounds name (not found)
 * 1.12 sounds name (not found)
 * [1.13 or last version sounds name](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) 
+
+## Configure Sound
+To enable sounds during countdown, open **_settings.yml_** file and in the section **_"sounds-settings"_** set : 
+> enable: true
+
+To change the sound, open **_settings.yml_** file and in the section **_"sounds-settings"_** set : 
+> name: NEW_SOUND_NAME
