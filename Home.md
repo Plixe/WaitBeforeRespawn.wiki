@@ -10,5 +10,6 @@ WaitBeforeRespawn is a spigot plugin who add countdown before players respawn. T
 * [Configure Anti-Unlogin](https://github.com/Plixe/WaitBeforeRespawn/wiki/Anti-Unlogin-Configuration)
 * [Configure Notifications](https://github.com/Plixe/WaitBeforeRespawn/wiki/Notifications-Configuration)
 * [Configure Sound](https://github.com/Plixe/WaitBeforeRespawn/wiki/Sound-Configuration)
+* [Configure Spectator Mode](https://github.com/Plixe/WaitBeforeRespawn/wiki/Spectator-Mode-Configuration)
 
 
